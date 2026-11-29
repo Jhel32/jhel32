@@ -1,0 +1,58 @@
+body 
+      { background-color: #BBD981;
+       background-size: 100%;
+	   background-repeat: no-repeat;
+	   color: #FFFFFF;
+	   width: 80%;
+	   margin: auto;
+       padding:0 
+       	   
+}
+
+
+h1 { font-weight: bold;
+
+}
+		
+.bio { text-align: center;
+            	   
+}
+#contact { 
+           background-color: #340913;
+		   font-size: 1em;
+           text-align: center;
+		   padding: 0;
+		   margin: 0;		   
+}
+
+h2 { 
+     background-color: #F2A2EE;
+     text-align: center;
+	 color: #752971;
+     padding-bottom: 0; 	 
+}
+
+h3{ background-color: #F2A2EE;
+     text-align: center;
+	 color: #752971;     
+
+ol { text-indent: 1em;
+
+} 
+   
+
+
+
+    
+
+
+
+		
+
+
+
+
+
+
+	  
+ 
