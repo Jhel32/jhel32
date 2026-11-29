@@ -1,144 +1,101 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<!DOCTYPE html><html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta charset="UTF-8">
-<html>
-<header></header>
-<title>index</title>
-
 <style>
 * {
   box-sizing: border-box;
 }
 
-body {
-  font-family: Arial;
-  margin: 0;
-}
-
-/* Header */
-header {
-  padding: 50px;
-  text-align: center;
-  background-image: url("banner_image.jpg");
-  color: white;
-}
-
-/* Top navigation bar */
-.navbar {
-  display: flex;
-  background-color: #333;
-}
-
-/* Navigation bar links */
-.navbar a {
-  color: white;
-  padding: 14px 20px;
-  text-decoration: none;
+.menu {
+  float: left;
+  width: 20%;
   text-align: center;
 }
 
-/* Change color on hover */
-.navbar a:hover {
-  background-color: #ddd;
-  color: black;
-}
-
-/* Column container */
-.container {  
-  display: flex;
-  flex-wrap: wrap;
-}
-
-/* Sidebar/left column */
-.side {
-  flex: 30%;
-  background-color: #f1f1f1;
-  padding: 20px;
-}
-
-/* Main column */
-.main {
-  flex: 70%;
-  background-color: white;
-  padding: 20px;
-}
-
-/* Fake image, just for this example */
-.fakeimg {
-  background-color: #aaa;
+.menu a {
+  background-color: #ce99ff;
+  padding: 8px;
+  margin-top: 7px;
+  display: block;
   width: 100%;
-  padding: 20px;
+  color: white;
 }
 
-/* Footer */
-footer {
-  padding: 20px;
+.main {
+  float: left;
+  width: 60%;
+  padding: 0 20px;
+}
+
+.right {
+  background-color: #ce99ff;
+  float: left;
+  width: 20%;
+  padding: 15px;
+  margin-top: 7px;
   text-align: center;
-  background: #ddd;
 }
 
-/* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
-@media screen and (max-width: 700px) {
-  .container, .navbar {   
-    flex-direction: column;
+.img {
+    float: center;
+    width: 100%;
+    padding: 0 850px;
+}
+@media only screen and (max-width: 1280px) {
+  /* For mobile phones: */
+  .menu, .main, .right {
+    width: 100%;
   }
 }
 </style>
+</head>
+<body style="font-family: Verdana; direction: ltr; min-height: 901px;" dir="ltr" spellcheck="false"><p>
+<meta name="viewport" content="width-device-width, initial-scale=1.0">    
+    
 
-<body>
-
-<!-- Header -->
-<header>
-  <h1>Welcome to my Page</h1>
-</header>
-
-<!-- Navigation Bar -->
-<div class="navbar">
-  <a href="#">Link</a>
-  <a href="#">Link</a>
-  <a href="#">Link</a>
-  <a href="#">Link</a>
+<br></p><div style="background-image: url('IconOnly_NoBuffer.png');padding:30px;text-align:center;">
+  <h1>Welcome to Adiel's Shop</h1>
 </div>
 
-<!-- Content Container -->
-<div class="container">
-  <div class="side">
-    <h2>About Me</h2>
-    <h5>Photo of me:</h5>
-    <div class="image" style="height:50px width:100px;"></div>
-    <img src="profile_pic1.JPEG" size="25%">
-    <p>Hello! My name is Sam Ortega. I am a Senior Engineer at SRP in the state of AZ.</p>
-    <h3>More Text</h3>
-    <p>This is my daughter Adiel who is helping me out achieve my goals in this website.</p>
-    <img src="adiel_profile_pic.jpg" size="15%">
-    
+<div style="overflow:auto">
+  <div class="menu">
+    <a href="adielshop.html">About</a>
+    <a href="products.html">Products</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="shipping.html">Shipping &amp; Handling</a>
   </div>
+
   <div class="main">
-    <h2>INVBAT-AI</h2>
-    <h5>Inventing Brain Assisting Tool using Artificial Intelligence, Nov 23, 2025</h5>
-    <img src="main_page_pic.jpg.png" size="25%">
-    
-    <p>Some text..</p>
-    <p>Sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
+    <h2>Hello Shoppers</h2>
     <br>
-    <h2>TITLE HEADING</h2>
-    <h5>Title description, Sep 2, 2025</h5>
-    <div class="fakeimg" style="height:200px;">Image</div>
-    <p>Some text..</p>
-    <p>Sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
+    <p>Welcome to my shop. This would be my personal website that I created myself. I am a crafter. 
+    Majority of my works are hand crafted. I designed them myself. I buy my own beads from different producers.
+    I mostly do jewelries for all ages. I can make a customized one per requested. I am just starting my business
+    so I will only feature the ones that is already made and ready to be shipped. </p>
+  </div>
+
+  <div class="right">
+    <h2>About</h2>
+    <p>Adiel Ortega</p>
+    <p>Owner</p>
+    <p>Phone: 240-708-6652</p>
+    <div>   
+       Address: 3825 W Anthem Way
+       Unit 2058
+       Anthem, AZ 86086
+    </div>
   </div>
 </div>
 
-<!-- Footer -->
-<footer>
-  <h2>Footer</h2>
-</footer>
-
-</body>
-</html>
-
-
+<div style="background-color:#e5e5e5;text-align:center;padding:10px;margin-top:7px;">© copyright jhelsakura35.com</div>
+<div> 
+<style>
+    background-image: url('banner_image1.JPG');
+</style>
+    
+</div>
 
 
-   
 
+
+
+</body></html>
